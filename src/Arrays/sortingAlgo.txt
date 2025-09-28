@@ -1,0 +1,24 @@
+**********sorting***********
+
+Bubble Sort -----> done
+
+Selection Sort -----> done
+
+Insertion Sort  -----> done
+
+Merge Sort  -------> done
+
+Quick Sort  -------> done
+
+Heap Sort
+
+Counting Sort
+
+Radix Sort
+
+Bucket Sort
+
+
+*************Searching*************
+Linear Searching
+Binary Searching
